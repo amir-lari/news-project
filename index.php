@@ -20,8 +20,8 @@ define('DB_PASSWORD', '');
 //mail
 define('MAIL_HOST', 'smtp.gmail.com');
 define('SMTP_AUTH', true);
-define('MAIL_USERNAME', 'amirpad82@gmail.com');
-define('MAIL_PASSWORD', 'uieznybhmcpkmaoh');
+define('MAIL_USERNAME', '');
+define('MAIL_PASSWORD', '');
 define('MAIL_PORT', 587);
 define('SENDER_MAIL', 'amirpad82@gmail.com');
 define('SENDER_NAME', 'نیوزینو');
